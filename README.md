@@ -78,10 +78,7 @@ src/
 requirements.txt       # Runtime dependencies
 ```
 
-Copyright (c) 2026 Helitha
-This software is completely free to use, modify, copy, and share however you like, for both personal and commercial projects.
-You don't have to include any copyright notices, though feel free to give credit if you find this useful!
-This software is provided "as is", without any warranties or guarantees. The author is not liable for any issues or damages that may come from using it.
+
 ## Notes
 
 - Use several clean reference boards when possible; five to eight references are recommended by the application.
